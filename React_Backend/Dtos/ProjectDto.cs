@@ -1,0 +1,11 @@
+namespace React_Backend.Dtos;
+
+public class ProjectDto
+{
+    public int Id { get; set; }
+    public string Title { get; set; }
+    public string Description { get; set; }
+    public string Category { get; set; }
+    public string GitHubUrl { get; set; }
+    public DateTime Date { get; set; }
+}
