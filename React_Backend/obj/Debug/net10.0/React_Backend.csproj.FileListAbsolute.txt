@@ -166,3 +166,5 @@ C:\Users\thoma\OneDrive\Documenten\HBO-ICT\Jaar 2 (2026-2027)\WPFW\React+Backend
 C:\Users\thoma\OneDrive\Documenten\HBO-ICT\Jaar 2 (2026-2027)\WPFW\React+Backend\React_Backend\obj\Debug\net10.0\React_Backend.pdb
 C:\Users\thoma\OneDrive\Documenten\HBO-ICT\Jaar 2 (2026-2027)\WPFW\React+Backend\React_Backend\obj\Debug\net10.0\React_Backend.genruntimeconfig.cache
 C:\Users\thoma\OneDrive\Documenten\HBO-ICT\Jaar 2 (2026-2027)\WPFW\React+Backend\React_Backend\obj\Debug\net10.0\ref\React_Backend.dll
+C:\Users\thoma\OneDrive\Documenten\HBO-ICT\Jaar 2 (2026-2027)\WPFW\React+Backend\React_backend\obj\Debug\net10.0\React_Backend.sourcelink.json
+C:\Users\thoma\OneDrive\Documenten\HBO-ICT\Jaar 2 (2026-2027)\WPFW\React+Backend\React_backend\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll

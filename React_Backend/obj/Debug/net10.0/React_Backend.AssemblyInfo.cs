@@ -10,10 +10,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("dd480207-61cf-4f04-bd79-ee592f8bd08c")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("React_Backend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+23d43de3bd7c3403ab1c3ecc6c74652dbcd76a67")]
 [assembly: System.Reflection.AssemblyProductAttribute("React_Backend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("React_Backend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

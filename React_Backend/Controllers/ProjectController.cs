@@ -2,6 +2,7 @@ using Microsoft.AspNetCore.Mvc;
 using React_Backend.Models;
 using React_Backend.Services;
 using React_Backend.Dtos;
+using Microsoft.AspNetCore.Authorization;
 
 namespace React_Backend.Controllers;
 
@@ -38,6 +39,7 @@ public class ProjectController : ControllerBase
     }
 
     [HttpPost]
+    [Authorize(Policy = "CanEdit")]
     public ProjectDto AddProject(ProjectDto project)
     {
         return _projectService.AddProject(project);
@@ -45,6 +47,7 @@ public class ProjectController : ControllerBase
 
 
     [HttpPut("{id}")]
+    [Authorize(Policy = "CanEdit")]
     public ActionResult<ProjectDto> UpdateProject(int id, ProjectDto project)
     {
         var updatedProject = _projectService.UpdateProject(id, project);
@@ -58,6 +61,7 @@ public class ProjectController : ControllerBase
     }
 
     [HttpDelete("{id}")]
+    [Authorize(Policy = "CanEdit")]
     public IActionResult DeleteProject(int id)
     {
         var project = _projectService.GetProjectById(id);
